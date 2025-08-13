@@ -1,0 +1,18 @@
+{
+  "name": "fabula",
+  "version": "1.2.0",
+  "description": "創作支援系Electronブラウザ fabula",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": ["Electron", "創作支援", "AIブラウザ", "fabula"],
+  "author": "elterica",
+  "license": "MIT",
+  "devDependencies": {
+    "electron-packager": "^28.2.1"
+  },
+  "dependencies": {
+    "electron-context-menu": "^5.1.1"
+  }
+}
